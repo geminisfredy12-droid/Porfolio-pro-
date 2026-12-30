@@ -1,0 +1,111 @@
+{
+ "profile": {
+  "contacts": "hartnico198@gmail.com | hartnico198@gmail.com\ngeminisfredy12@gmail.com | geminisfredy12@gmail.com"
+ },
+ "items": [
+  {
+   "kind": "service",
+   "title": "Secrétariat bureautique",
+   "title_en": "Office secretarial work",
+   "descr": "Saisie et mise en forme de documents.",
+   "descr_en": "Typing and document formatting."
+  },
+  {
+   "kind": "service",
+   "title": "Word, Excel, Publisher",
+   "title_en": "Word, Excel, Publisher",
+   "descr": "Rapports, tableaux et mises en page.",
+   "descr_en": "Reports, spreadsheets and layouts."
+  },
+  {
+   "kind": "service",
+   "title": "Logos et affiches",
+   "title_en": "Logos and posters",
+   "descr": "Une identité claire pour votre activité.",
+   "descr_en": "A clear identity for your business."
+  },
+  {
+   "kind": "service",
+   "title": "Montage vidéo",
+   "title_en": "Video editing",
+   "descr": "Vidéos rythmées, voix off et sous-titres.",
+   "descr_en": "Paced videos, voice-over and subtitles."
+  },
+  {
+   "kind": "service",
+   "title": "Contenus publicitaires et éducatifs",
+   "title_en": "Ads and educational content",
+   "descr": "Publicités et leçons en vidéo.",
+   "descr_en": "Video ads and lessons."
+  },
+  {
+   "kind": "service",
+   "title": "Sites web",
+   "title_en": "Websites",
+   "descr": "Des sites adaptés au téléphone.",
+   "descr_en": "Mobile-friendly sites."
+  },
+  {
+   "kind": "service",
+   "title": "Applications web et mobiles",
+   "title_en": "Web and mobile apps",
+   "descr": "De l’idée au prototype utilisable.",
+   "descr_en": "From idea to usable prototype."
+  },
+  {
+   "kind": "service",
+   "title": "Réseaux et cybersécurité",
+   "title_en": "Networks and cybersecurity",
+   "descr": "Initiation et sensibilisation.",
+   "descr_en": "Introduction and awareness."
+  },
+  {
+   "kind": "project",
+   "title": "Africa Food",
+   "title_en": "Africa Food",
+   "descr": "Application de cuisine africaine avec recettes pas à pas.",
+   "descr_en": "African cooking app with step-by-step recipes.",
+   "links": ""
+  },
+  {
+   "kind": "project",
+   "title": "School for All",
+   "title_en": "School for All",
+   "descr": "Projet éducatif en ligne.",
+   "descr_en": "Online education project.",
+   "links": "https://schoolforalll.ifree.page"
+  },
+  {
+   "kind": "project",
+   "title": "Shak’s Max Management",
+   "title_en": "Shak’s Max Management",
+   "descr": "Gestion scolaire : notes, bulletins, comptes.",
+   "descr_en": "School management: grades, reports, accounts.",
+   "links": ""
+  },
+  {
+   "kind": "project",
+   "title": "Marketing Pro",
+   "title_en": "Marketing Pro",
+   "descr": "Application web de marketing : contacts, campagnes WhatsApp et idées de publications.",
+   "descr_en": "Marketing web app: contacts, WhatsApp campaigns and post ideas.",
+   "links": "https://github.com/geminisfredy12-droid/Marketing-pro-"
+  },
+  {
+   "kind": "project",
+   "title": "Geminis Study",
+   "title_en": "Geminis Study",
+   "descr": "Application d’étude : cours, cartes de révision et programme.",
+   "descr_en": "Study app: courses, revision cards and schedule.",
+   "links": "https://github.com/geminisfredy12-droid/Geminis-Study-"
+  },
+  {
+   "kind": "project",
+   "title": "Alerte Sécurité",
+   "title_en": "Alerte Sécurité",
+   "descr": "Bouton SOS qui envoie la position par WhatsApp ou SMS, avec minuteur.",
+   "descr_en": "SOS button that sends your location by WhatsApp or SMS, with a timer.",
+   "links": "https://github.com/geminisfredy12-droid/Alerte-s-curit-"
+  }
+ ]
+}

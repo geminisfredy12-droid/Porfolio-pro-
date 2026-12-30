@@ -1,0 +1,9 @@
+MISE EN LIGNE (une seule fois)
+1. GitHub : créez un dépôt public (ex. portfolio) et envoyez-y tous les fichiers décompressés.
+2. Settings > Pages > Deploy from a branch > main > Save.
+3. Clé d'accès : photo de profil > Settings > Developer settings > Fine-grained tokens > Generate new token.
+   Repository access : Only select repositories > votre dépôt. Permissions > Contents : Read and write.
+   Copiez la clé. Ne la partagez jamais et ne la mettez jamais dans un fichier du dépôt.
+
+UTILISATION : ouvrez https://VOTRE-NOM.github.io/portfolio/admin.html
+Le site se met à jour quelques minutes après Enregistrer. Fichiers : 20 Mo max.
